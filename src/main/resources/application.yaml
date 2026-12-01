@@ -1,3 +1,12 @@
 spring:
   application:
     name: ticket-api
+  datasource:
+    url: jdbc:postgresql://localhost:5433/ticket
+    username: ticket
+    password: ticket
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
