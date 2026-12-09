@@ -10,3 +10,9 @@ spring:
     hibernate:
       ddl-auto: validate
 
+  flyway:
+    validate-migration-naming: true
+
+ticket:
+  reservation:
+    hold-duration: 10m
