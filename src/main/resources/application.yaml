@@ -16,3 +16,4 @@ spring:
 ticket:
   reservation:
     hold-duration: 10m
+    max-seats: 4
